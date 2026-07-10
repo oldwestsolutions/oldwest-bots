@@ -1,0 +1,28 @@
+{
+  "name": "@oldwest/oldwest-bots",
+  "version": "0.1.0",
+  "description": "OldWest GitHub, Discord, and community bots",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oldwest/oldwest-bots.git"
+  },
+  "homepage": "https://github.com/oldwest/oldwest-bots#readme",
+  "bugs": {
+    "url": "https://github.com/oldwest/oldwest-bots/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["oldwest", "open-source", "community"]
+}
